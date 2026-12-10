@@ -37,6 +37,7 @@ export function createFooter() {
             <h2>Playzy</h2>
             <a href="/about/">About</a>
             <a href="/contact/">Contact</a>
+            <a href="https://github.com/DharmikGohil013/GDGS-Games" target="_blank" rel="noopener noreferrer" aria-label="Star Playzy on GitHub">Star on GitHub</a>
           </div>
           <div class="footer-nav-group">
             <h2>Legal</h2>
